@@ -1,0 +1,3 @@
+[submodule ".cursor"]
+	path = .cursor
+	url = git@git-trabajo:aguerra-ve/cursor-rules-common.git
